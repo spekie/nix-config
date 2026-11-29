@@ -4,10 +4,10 @@
 
 # Installation
 
-On a newly installed NixOS system, clone this repository:
+On a new installation, clone this repository:
 
 ```bash
-nix-shell -p git --command 'git clone https://github.com/spekie/nix-config.git'
+git clone https://gitlab.com/spekie/nix-config.git
 ```
 
 ## Configure
@@ -30,4 +30,4 @@ nixosConfigurations.HOSTNAME = nixpkgs.lib.nixosSystem {
 
 ## Finalise 
 
-Rebuild using the flake and reboot the system.
+Install using the flake and reboot the system.
