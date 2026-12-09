@@ -7,7 +7,7 @@
 On a new installation, clone this repository:
 
 ```bash
-git clone https://gitlab.com/spekie/nix-config.git
+git clone https://github.com/spekie/nix-config.git
 ```
 
 ## Configure
